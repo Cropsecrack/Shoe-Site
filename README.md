@@ -1,7 +1,11 @@
 # Shoe-Site
 This is a safe website where you can browse past thousands of shoes, and find some of the best shoes in india! 
 This website is open-sourced meaning anyone can copy this for their own use and for purchasing products (which is a new feature coming up soon) you can check whether this site is safe by checking the code in the index.html file.
+
+
 *Lets dive into the topic now shall we?*
+
+
 Shopping for sneakers and limited-edition footwear online has become an exhausting exercise in guesswork. Between misleading product photos, hidden markups, pop-up clutter, and the constant worry of ending up with a convincing counterfeit, most resale marketplaces force buyers to shoulder far too much risk before they ever click purchase. MineAtlas was designed from the ground up to solve those exact frustrations, combining the visual clarity of a modern editorial storefront with transparent verification and pricing tools that put the buyer back in control.
 
 What makes MineAtlas feel genuinely trustworthy is its insistence on honesty at every visual touchpoint. Rather than relying on recycled stock images or generic placeholder graphics shared across dozens of unrelated listings, every single pair in the MineAtlas catalog—spanning 79 silhouettes across 42 global and Indian brands—features its own distinct, real product photograph. Buyers can immediately see what the shoe actually looks like before inspecting deeper details. Paired with an interactive six-point inspection showcase covering stitching, materials, outsole molding, insole size matrices, gram-level weight checks, and a serialized MineAtlas authenticity seal, the site treats verification as an open, understandable process rather than a vague marketing badge tucked into a footer.
